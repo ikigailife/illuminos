@@ -1,0 +1,233 @@
+header {
+  width: 1340px;
+  height: 90px;
+  margin: 0 auto;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  .logo {
+    width: 210px;
+    height: 60px;
+  }
+  .menu {
+    width: 670px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 23px;
+    justify-content: center;
+    .section {
+      cursor: pointer;
+      a {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 5px;
+      }
+      img {
+        width: 30px;
+        height: 30px;
+      }
+      p {
+        color: #807e81;
+      }
+      p:active {
+        color: #fff;
+      }
+    }
+    .section:active {
+      transform: translateY(4px);
+      transition: 0.1s;
+    }
+  }
+  .btn-header {
+    width: 100px;
+    height: 40px;
+    background-color: #f41b3b;
+    border-radius: 3px;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+  }
+  .btn-header:focus {
+    outline: none;
+  }
+  .btn-header:active {
+    transform: translateY(4px);
+    transition: 0.1s;
+  }
+}
+.heading{
+  color: #fff;
+  font-size: 32px;
+  padding: 40px 0 0 80px;
+}
+.sections{
+  display: flex;
+  gap: 155px;
+  justify-content: center;
+  margin-top: 60px;
+  .section{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+      .image-movie{  
+        width: 300px;
+        height: 450px;
+      }
+      .description{
+        color: #fff;
+        font-size: 20px;
+        font-family: 'Gilroy-Light';
+        width: 300px;
+      }
+    
+  }
+}
+.expert-sections{
+  display: flex;
+  gap: 85px;
+  justify-content: center;
+  margin-top: 60px;
+    .section{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+      .image-movie{  
+        width: 300px;
+        height: 450px;
+      }
+      .description{
+        color: #fff;
+        font-size: 20px;
+        font-family: 'Gilroy-Light';
+        width: 300px;
+      }
+    }
+    .comments{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        justify-content: center;
+      .section{
+        width: 720px;
+        padding: 20px;
+        border: solid 1px #3E78BC;
+        border-radius: 40px;
+
+        p{
+          color: #fff;
+          font-size: 20px;
+          font-family: 'Gilroy-Light';
+        }
+      }
+    }
+}
+.subscription{
+  display: flex;
+  flex-direction: row;
+  gap: 60px;
+  justify-content: center;
+  margin-top: 90px;
+  &-heading{
+    color: #fff;
+    font-size: 32px;
+    font-family: 'Gilroy-Light';
+    width: 640px;
+  }
+  &-sections{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    .box-input{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      p{
+        font-size: 20px;
+        color: #fff;
+      }
+      input{
+        width: 500px;
+        height: 60px;
+        border: solid 1px #fff;
+        background: transparent;
+        color: #fff;
+        font-family: 'Gilroy-Light';
+        padding-left: 20px;
+        font-size: 20px;
+      }
+      input::placeholder{
+        color: #fff;
+      }
+    }
+    .box-button{
+      width: 500px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      .btn-submit{
+        width: 500px;
+        height: 60px;
+        background-color: #3E78BC;
+        border: none;
+        color: #fff;
+        font-size: 20px;
+        font-family: 'Gilroy-Light';
+      }
+      .btn-submit:active{
+        transform: translateY(4px);
+        transition: 0.1s;
+      }
+      .description{
+        color: #fff;
+        font-size: 12px;
+        font-family: 'Gilroy-Light';
+        text-align: center;
+      }
+    }
+  }
+}
+
+
+footer {
+  hr {
+    width: 100%;
+    height: 5px;
+    background-color: #f41b3b;
+    border: none;
+    margin: 100px 0 50px 0;
+  }
+  .footer-wrapper {
+    display: flex;
+    flex-direction: column;
+    a {
+      width: 60px;
+      height: 60px;
+      align-self: end;
+
+      button {
+        width: 60px;
+        height: 60px;
+        border-radius: 4px 0 0 4px;
+        border: none;
+        background-color: #f41b3b;
+        img {
+          width: 30px;
+          height: 30px;
+        }
+      }
+      button:active {
+        transform: translateY(4px);
+        transition: 0.1s;
+      }
+    }
+    .footer-logo {
+      width: 210px;
+      height: 60px;
+      align-self: center;
+      margin: 60px 0 75px 0;
+    }
+  }
+}

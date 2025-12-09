@@ -1,0 +1,13 @@
+cinema_db
+
+
+CREATE TABLE movies (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(255) NOT NULL,
+    year YEAR NOT NULL,
+    genres VARCHAR(255),          -- "аниме, мультфильм, фэнтези"
+    rating DECIMAL(3,1),          -- например, 9.8
+    description TEXT,
+    poster_path VARCHAR(500),     -- путь к изображению (относительно проекта)
+    added_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

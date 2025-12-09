@@ -1,0 +1,129 @@
+.container {
+  margin: 0 auto;
+}
+
+img {
+  width: 210px;
+  height: 60px;
+  margin: 20px 0 60px 50px;
+}
+
+.background {
+  width: 1140px;
+  background-color: #fff;
+  margin-top: 117px;
+  margin: 0 auto;
+}
+.background h1 {
+  font-family: "Gilroy-Light";
+  font-weight: 500;
+  padding: 30px 0 0 35px;
+}
+.background .inputBox {
+  width: 940px;
+  display: flex;
+  flex-direction: column;
+  margin: 87px 0 50px 100px;
+  gap: 20px;
+}
+.background .inputBox input {
+  height: 40px;
+  font-family: "Gilroy-Light";
+  font-weight: 600;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: solid 1px #000;
+  padding-left: 10px;
+}
+.background .inputBox input:focus {
+  outline: none;
+}
+.background .inputBox input::placeholder {
+  color: #747474;
+}
+.background button {
+  width: 440px;
+  height: 50px;
+  background-color: #F41B3B;
+  border: none;
+  color: #fff;
+  font-family: "Gilroy-Light";
+  letter-spacing: 1px;
+  margin: 50px 0 100px 350px;
+  cursor: pointer;
+}
+.background button:focus {
+  width: 740px;
+  margin-left: 200px;
+  transition: 0.5s;
+  transform: translateY(5px);
+  background-color: #3FE044;
+}
+.background button:not(:focus) {
+  transition: 0.5s;
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+  }
+  .background {
+    width: 768px;
+    height: 670px;
+    margin-top: 80px;
+  }
+  .background h1 {
+    padding: 30px 0 0 130px;
+    width: 510px;
+  }
+  .background p {
+    padding: 20px 0 0 150px;
+  }
+  .background .inputBox {
+    width: 550px;
+    margin: 109px 109px 20px 109px;
+  }
+  .background button {
+    width: 400px;
+    margin: 60px 0 0 184px;
+  }
+  .background button:focus {
+    width: 480px;
+    margin-left: 144px;
+  }
+}
+@media (max-width: 390px) {
+  .background {
+    width: 768px;
+    height: 670px;
+    margin-top: 80px;
+  }
+  .background h1 {
+    font-size: 20px;
+    padding: 20px 0 0 10px;
+    width: 320px;
+  }
+  .background p {
+    padding: 20px 0 0 20px;
+  }
+  .background .inputBox {
+    width: 290px;
+    margin: 130px 50px 30px 50px;
+  }
+  .background p:nth-of-type(2) {
+    margin: 0;
+    width: 310px;
+    padding: 0 0 0 40px;
+    font-size: 12px;
+  }
+  .background button {
+    width: 170px;
+    height: 50px;
+    margin: 30px 0 0 110px;
+  }
+  .background button:focus {
+    width: 200px;
+    margin-left: 95px;
+  }
+}/*# sourceMappingURL=UserChanding.css.map */

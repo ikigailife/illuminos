@@ -1,0 +1,259 @@
+header {
+  width: 1340px;
+  height: 90px;
+  margin: 0 auto;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+}
+header .logo {
+  width: 210px;
+  height: 60px;
+}
+header .menu {
+  width: 670px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 23px;
+  justify-content: center;
+}
+header .menu .section {
+  cursor: pointer;
+}
+header .menu .section a {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+}
+header .menu .section img {
+  width: 30px;
+  height: 30px;
+}
+header .menu .section p {
+  color: #807e81;
+}
+header .menu .section p:active {
+  color: #fff;
+}
+header .menu .section:active {
+  transform: translateY(4px);
+  transition: 0.1s;
+}
+header .btn-header {
+  width: 100px;
+  height: 40px;
+  background-color: #f41b3b;
+  border-radius: 3px;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+header .btn-header:focus {
+  outline: none;
+}
+header .btn-header:active {
+  transform: translateY(4px);
+  transition: 0.1s;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.wrapper-FAQ {
+  width: 590px;
+  margin-left: 50px;
+}
+.wrapper-FAQ .heading {
+  color: #fff;
+  font-size: 32px;
+  text-align: center;
+}
+.wrapper-FAQ-sections {
+  margin-top: 20px;
+}
+.wrapper-FAQ-sections .section {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  width: 590px;
+}
+.wrapper-FAQ-sections .section .number {
+  width: 40px;
+  height: 40px;
+  color: #fff;
+  border: solid 5px #3e78bc;
+  text-align: center;
+  align-content: center;
+  font-size: 20px;
+}
+.wrapper-FAQ-sections .section-text-heading {
+  color: #fff;
+  font-family: "Gilroy-Light";
+  padding: 10px 0 0 0;
+  font-size: 20px;
+}
+.wrapper-FAQ-sections .section-text .description {
+  color: #fff;
+  font-family: "Gilroy-Light";
+  padding: 20px 0 0 25px;
+  width: 500px;
+  text-align: justify;
+}
+.wrapper-help {
+  width: 590px;
+  margin-right: 90px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.wrapper-help .heading {
+  color: #fff;
+  font-size: 32px;
+  text-align: center;
+}
+.wrapper-help-sections .section {
+  display: flex;
+  align-self: flex-end;
+}
+.wrapper-help-sections .section .message {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  width: 600px;
+  height: 500px;
+  border-radius: 10px;
+  background: linear-gradient(45deg, rgba(244, 27, 59, 0.5), rgb(24, 132, 247));
+}
+.wrapper-help-sections .section .message .user {
+  display: flex;
+  gap: 5px;
+  padding: 10px;
+}
+.wrapper-help-sections .section .message .user img {
+  width: 30px;
+  height: 30px;
+}
+.wrapper-help-sections .section .message .user .text-box {
+  background-color: #fff;
+  width: 440px;
+  padding: 5px;
+  margin: 10px 0 0 0;
+  border-radius: 0 10px 10px 10px;
+}
+.wrapper-help-sections .section .message .user .text-box p {
+  font-family: "Gilroy-Light";
+}
+.wrapper-help-sections .section .message .input-text {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  padding: 40px 10px 10px 10px;
+}
+.wrapper-help-sections .section .message .input-text textarea {
+  width: 530px;
+  height: 40px;
+  border-radius: 20px;
+  padding: 10px;
+  font-family: "Gilroy-Light";
+  color: #4e4e4e;
+  resize: none;
+}
+.wrapper-help-sections .section .message .input-text textarea::placeholder {
+  color: #4e4e4e;
+}
+.wrapper-help-sections .section .message .input-text img {
+  width: 40px;
+  height: 40px;
+}
+.wrapper-help-sections .section .message .input-text img:active {
+  transform: translateY(4px);
+  transition: 0.1s;
+}
+
+.heading {
+  color: #fff;
+  font-size: 32px;
+  text-align: center;
+  margin: 60px 0 40px 0;
+}
+
+.news-description {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 40px;
+  row-gap: 45px;
+  margin: 60px 0 0 0;
+}
+.news-description .section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.news-description .section img {
+  width: 300px;
+  height: 450px;
+  cursor: pointer;
+}
+.news-description .section img:active {
+  transform: translateY(4px);
+  transition: 0.1s;
+}
+.news-description .section .wrapper-text {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.news-description .section .wrapper-text p {
+  color: #fff;
+  font-size: 20px;
+  font-family: "Gilroy-Light";
+  width: 300px;
+}
+.news-description .section .wrapper-text p span {
+  color: #3e78bc;
+}
+
+footer hr {
+  width: 100%;
+  height: 5px;
+  background-color: #f41b3b;
+  border: none;
+  margin: 100px 0 50px 0;
+}
+footer .footer-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+footer .footer-wrapper a {
+  width: 60px;
+  height: 60px;
+  align-self: end;
+}
+footer .footer-wrapper a button {
+  width: 60px;
+  height: 60px;
+  border-radius: 4px 0 0 4px;
+  border: none;
+  background-color: #f41b3b;
+}
+footer .footer-wrapper a button img {
+  width: 30px;
+  height: 30px;
+}
+footer .footer-wrapper a button:active {
+  transform: translateY(4px);
+  transition: 0.1s;
+}
+footer .footer-wrapper .footer-logo {
+  width: 210px;
+  height: 60px;
+  align-self: center;
+  margin: 60px 0 75px 0;
+}/*# sourceMappingURL=SupportAndHelp.css.map */

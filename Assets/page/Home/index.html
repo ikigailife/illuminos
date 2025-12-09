@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../css/style.css" />
+    <link rel="stylesheet" href="../../css/Home.css" />
+    <title>Главная страница</title>
+    <style>
+      /* === Модальное окно оплаты === */
+      .modal-overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.7);
+        z-index: 1000;
+        justify-content: center;
+        align-items: center;
+      }
+      .modal {
+        background: white;
+        border-radius: 16px;
+        width: 90%;
+        max-width: 500px;
+        padding: 30px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        text-align: center;
+        position: relative;
+      }
+      .modal h2 {
+        color: #e53935;
+        margin-bottom: 20px;
+      }
+      .modal p.plan-title {
+        font-size: 1.2em;
+        font-weight: bold;
+        margin-bottom: 15px;
+        color: #333;
+      }
+      .payment-methods {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin: 20px 0;
+      }
+      .payment-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        padding: 14px;
+        border: 2px solid #eee;
+        border-radius: 12px;
+        background: #fafafa;
+        cursor: pointer;
+        transition: all 0.2s;
+        font-size: 16px;
+        color: #333;
+      }
+      .payment-btn:hover {
+        border-color: #e53935;
+        background: #fff5f5;
+        transform: scale(1.02);
+      }
+      .payment-btn img {
+        width: 32px;
+        height: 32px;
+        object-fit: contain;
+      }
+      .modal-close {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        font-size: 24px;
+        cursor: pointer;
+        color: #999;
+        transition: color 0.2s;
+      }
+      .modal-close:hover {
+        color: #e53935;
+      }
+
+      /* === Анимация кнопки оплаты === */
+      .btn-subs {
+        background: #e53935;
+        color: white;
+        border: none;
+        padding: 12px 24px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+        font-size: 16px;
+        transition: all 0.15s;
+        box-shadow: 0 4px 0 #b72a2a;
+      }
+      .btn-subs:hover {
+        background: #d32f2f;
+      }
+      .btn-subs:active {
+        transform: translateY(4px);
+        box-shadow: none;
+      }
+      .btn-subs:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        transform: none;
+        box-shadow: none;
+      }
+
+      /* === Выделение выбранного тарифа === */
+      .subscriptions {
+        position: relative;
+        transition: transform 0.3s;
+      }
+      .subscriptions:hover {
+        transform: translateY(-5px);
+      }
+
+      /* Иконки (заглушки — можно заменить на SVG) */
+      .icon-yandex { background: #ffcc00; border-radius: 6px; }
+      .icon-sber { background: #0080ff; }
+      .icon-card { background: linear-gradient(135deg, #ff9a9e, #fad0c4); }
+      .icon-google { background: #4285f4; }
+      .icon-apple { background: #000; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <img class="logo" src="../../img/Home/Header/logo.svg" alt="logo" />
+        <div class="menu">
+          <div class="section">
+            <a href="../Home/index.html">
+              <img src="../../img/Home/Header/home.svg" alt="home" />
+              <p>Главная</p>
+            </a>
+          </div>
+          <div class="section">
+            <a href="../Search/index.php">
+              <img src="../../img/Home/Header/kino.svg" alt="kino" />
+              <p>Кино</p>
+            </a>
+          </div>
+          <div class="section">
+            <a href="../History/index.html">
+              <img src="../../img/Home/Header/love.svg" alt="kino" />
+              <p>История</p>
+            </a>
+          </div>
+          <div class="section">
+            <a href="../Account/index.html">
+              <img src="../../img/Home/Header/subscriptions.svg" alt="kino" />
+              <p>Личный кабинет</p>
+            </a>
+          </div>
+          <div class="section">
+            <a href="../SupportAndHelp/index.html">
+              <img src="../../img/Home/Header/board.svg" alt="kino" />
+              <p>Помощь</p>
+            </a>
+          </div>
+          <div class="section">
+            <a href="../Discounts/index.html">
+              <img src="../../img/Home/Header/board.svg" alt="kino" />
+              <p>Скидки</p>
+            </a>
+          </div>
+          <div class="section">
+            <a href="../Communities/index.html">
+              <img src="../../img/Home/Header/board.svg" alt="kino" />
+              <p>Сообщество</p>
+            </a>
+          </div>
+          <div class="section">
+            <a href="../AboutUs/index.html">
+              <img src="../../img/Home/Header/board.svg" alt="kino" />
+              <p>О компании</p>
+            </a>
+          </div>
+          <div class="section">
+            <a href="../NewsBlog/index.html">
+              <img src="../../img/Home/Header/board.svg" alt="kino" />
+              <p>Блог</p>
+            </a>
+          </div>
+        </div>
+        <a href="../Authorization/index.html">
+          <button class="btn-header">Войти</button>
+        </a>
+      </header>
+
+      <div class="search">
+        <input
+          class="search-films-input"
+          placeholder="Введите название фильма"
+        />
+
+        <img
+          class="search-films-icon"
+          src="../../img/Home/search-films-icon.svg"
+          alt="search-films-icon"
+        />
+      </div>
+
+      <h1 class="title">Подписки</h1>
+      <div class="subs-wrapper">
+        <div class="subscriptions">
+          <li>стандартный</li>
+          <div class="list">
+            <p>Цена:<span> 990 ₽</span></p>
+            <p>Качество видео:<span> 720p</span></p>
+            <p>Количество устройств:<span> 1</span></p>
+            <p>Доступ к всей библиотеке контента Retflix</p>
+            <p>Просмотр на телевизоре, компьютере, смартфоне или планшете</p>
+          </div>
+          <button class="btn-subs" data-plan="Стандартный (990 ₽)">Оплатить</button>
+        </div>
+        <div class="subscriptions">
+          <li>премиум</li>
+          <div class="list">
+            <p>Цена:<span> 1 990 ₽</span></p>
+            <p>Качество видео:<span> 1080p</span></p>
+            <p>Количество устройств:<span> 2</span></p>
+            <p>Более высокое качество видео</p>
+            <p>Возможность смотреть одновременно на двух устройствах</p>
+          </div>
+          <button class="btn-subs" data-plan="Премиум (1 990 ₽)">Оплатить</button>
+        </div>
+        <div class="subscriptions">
+          <li>ультра</li>
+          <div class="list">
+            <p>Цена:<span> 2 990 ₽</span></p>
+            <p>Качество видео:<span> 4K/Ultra HDR</span></p>
+            <p>Количество устройств:<span> 4</span></p>
+            <p>Наивысшее качество видео (4K/Ultra HD с HDR)</p>
+            <p>Возможность смотреть одновременно на четырёх устройствах</p>
+          </div>
+          <button class="btn-subs" data-plan="Ультра (2 990 ₽)">Оплатить</button>
+        </div>
+      </div>
+
+      <!-- ... остальной контент (новинки, популярное) можно оставить как есть ... -->
+
+    </div>
+
+    <!-- 🔲 Модальное окно оплаты -->
+    <div class="modal-overlay" id="paymentModal">
+      <div class="modal">
+        <div class="modal-close" onclick="closeModal()">×</div>
+        <h2>Выберите способ оплаты</h2>
+        <p class="plan-title" id="modalPlanTitle">Стандартный (990 ₽)</p>
+
+        <div class="payment-methods">
+          <div class="payment-btn">
+            <div class="icon-yandex" style="width:32px;height:32px;"></div>
+            <span>ЮMoney</span>
+          </div>
+          <div class="payment-btn">
+            <div class="icon-sber" style="width:32px;height:32px;"></div>
+            <span>Сбербанк Онлайн</span>
+          </div>
+          <div class="payment-btn">
+            <div class="icon-card" style="width:32px;height:32px;"></div>
+            <span>Банковской картой</span>
+          </div>
+          <div class="payment-btn">
+            <div class="icon-google" style="width:32px;height:32px;"></div>
+            <span>Google Pay</span>
+          </div>
+          <div class="payment-btn">
+            <div class="icon-apple" style="width:32px;height:32px;"></div>
+            <span>Apple Pay</span>
+          </div>
+        </div>
+
+        <p style="font-size: 0.9em; color: #777; margin-top: 20px;">
+          После выбора вас перенаправит на защищённую страницу оплаты.
+        </p>
+      </div>
+    </div>
+
+
+
+
+
+      <div class="recommendations">
+        <div class="recommendations-title">
+          <h1 class="heading">Новинки</h1>
+          <div class="more">
+            <p>Больше</p>
+            <img src="../../img/Home/Recommendations/arrow.svg" alt="arrow" />
+          </div>
+        </div>
+        <div class="recommendations-products">
+          <div class="section">
+            <img
+              src="../../img/Global/products/deadEdinorog.svg"
+              alt="products"
+            />
+            <div class="shadow">
+              <p>Смерть единорога</p>
+            </div>
+          </div>
+          <div class="section">
+            <img src="../../img/Global/products/mikki17.svg" alt="products" />
+            <div class="shadow">
+              <p>Микки 17</p>
+            </div>
+          </div>
+          <div class="section">
+            <img
+              src="../../img/Global/products/womanVoDvore.svg"
+              alt="products"
+            />
+            <div class="shadow">
+              <p>Женщина во дворе</p>
+            </div>
+          </div>
+          <div class="section">
+            <img src="../../img/Global/products/Duna2.svg" alt="products" />
+            <div class="shadow">
+              <p>Дюна: часть вторая</p>
+            </div>
+          </div>
+          <div class="section">
+            <a href="../DescriptionMovie/index.html">
+              <img
+                src="../../img/Global/products/Minecraft.svg"
+                alt="products"
+              />
+              <div class="shadow">
+                <p>Minecraft в кино</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="recommendations">
+        <div class="recommendations-title">
+          <h1 class="heading">Популярные</h1>
+          <div class="more">
+            <p>Больше</p>
+            <img src="../../img/Home/Recommendations/arrow.svg" alt="arrow" />
+          </div>
+        </div>
+        <div class="recommendations-products">
+          <div class="section">
+            <img
+              src="../../img/Global/products/VeterKrepchaet.svg"
+              alt="products"
+            />
+            <div class="shadow">
+              <p>Ветер крепчает</p>
+            </div>
+          </div>
+          <div class="section">
+            <img src="../../img/Global/products/Ponio.svg" alt="products" />
+            <div class="shadow">
+              <p>Рыбка Поньо на утесе</p>
+            </div>
+          </div>
+          <div class="section">
+            <img src="../../img/Global/products/Vedmak.svg" alt="products" />
+            <div class="shadow">
+              <p>Ведьмак: Зов морской бездны</p>
+            </div>
+          </div>
+          <div class="section">
+            <img src="../../img/Global/products/Totoro.svg" alt="products" />
+            <div class="shadow">
+              <p>Мой сосед Тоторо</p>
+            </div>
+          </div>
+          <div class="section">
+            <img
+              src="../..//img/Global/products/BoysAndPtiqa.svg"
+              alt="products"
+            />
+            <div class="shadow">
+              <p>Мальчик и птица</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <hr />
+        <div class="footer-wrapper">
+          <a href="#top">
+            <button>
+              <img src="../../img/Home/Footer/arrow.svg" alt="arrow" />
+            </button>
+          </a>
+          <img
+            class="footer-logo"
+            src="../../img/Home/Header/logo.svg"
+            alt="logo"
+          />
+        </div>
+      </footer>
+    </div>
+        <script>
+      // Открытие модального окна
+      document.querySelectorAll('.btn-subs').forEach(btn => {
+        btn.addEventListener('click', function() {
+          const plan = this.dataset.plan;
+          document.getElementById('modalPlanTitle').textContent = plan;
+          document.getElementById('paymentModal').style.display = 'flex';
+        });
+      });
+
+      // Закрытие модального окна
+      function closeModal() {
+        document.getElementById('paymentModal').style.display = 'none';
+      }
+
+      // Закрытие по клику вне модалки
+      document.getElementById('paymentModal').addEventListener('click', function(e) {
+        if (e.target === this) closeModal();
+      });
+
+      // Закрытие по Esc
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') closeModal();
+      });
+    </script>
+  </body>
+</html>

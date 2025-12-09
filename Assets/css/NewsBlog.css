@@ -1,0 +1,231 @@
+header {
+  width: 1340px;
+  height: 90px;
+  margin: 0 auto;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+}
+header .logo {
+  width: 210px;
+  height: 60px;
+}
+header .menu {
+  width: 670px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 23px;
+  justify-content: center;
+}
+header .menu .section {
+  cursor: pointer;
+}
+header .menu .section a {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+}
+header .menu .section img {
+  width: 30px;
+  height: 30px;
+}
+header .menu .section p {
+  color: #807e81;
+}
+header .menu .section p:active {
+  color: #fff;
+}
+header .menu .section:active {
+  transform: translateY(4px);
+  transition: 0.1s;
+}
+header .btn-header {
+  width: 100px;
+  height: 40px;
+  background-color: #f41b3b;
+  border-radius: 3px;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+header .btn-header:focus {
+  outline: none;
+}
+header .btn-header:active {
+  transform: translateY(4px);
+  transition: 0.1s;
+}
+
+.heading {
+  color: #fff;
+  font-size: 32px;
+  padding: 40px 0 0 80px;
+}
+
+.sections {
+  display: flex;
+  gap: 155px;
+  justify-content: center;
+  margin-top: 60px;
+}
+.sections .section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.sections .section .image-movie {
+  width: 300px;
+  height: 450px;
+}
+.sections .section .description {
+  color: #fff;
+  font-size: 20px;
+  font-family: "Gilroy-Light";
+  width: 300px;
+}
+
+.expert-sections {
+  display: flex;
+  gap: 85px;
+  justify-content: center;
+  margin-top: 60px;
+}
+.expert-sections .section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.expert-sections .section .image-movie {
+  width: 300px;
+  height: 450px;
+}
+.expert-sections .section .description {
+  color: #fff;
+  font-size: 20px;
+  font-family: "Gilroy-Light";
+  width: 300px;
+}
+.expert-sections .comments {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+}
+.expert-sections .comments .section {
+  width: 720px;
+  padding: 20px;
+  border: solid 1px #3E78BC;
+  border-radius: 40px;
+}
+.expert-sections .comments .section p {
+  color: #fff;
+  font-size: 20px;
+  font-family: "Gilroy-Light";
+}
+
+.subscription {
+  display: flex;
+  flex-direction: row;
+  gap: 60px;
+  justify-content: center;
+  margin-top: 90px;
+}
+.subscription-heading {
+  color: #fff;
+  font-size: 32px;
+  font-family: "Gilroy-Light";
+  width: 640px;
+}
+.subscription-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.subscription-sections .box-input {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.subscription-sections .box-input p {
+  font-size: 20px;
+  color: #fff;
+}
+.subscription-sections .box-input input {
+  width: 500px;
+  height: 60px;
+  border: solid 1px #fff;
+  background: transparent;
+  color: #fff;
+  font-family: "Gilroy-Light";
+  padding-left: 20px;
+  font-size: 20px;
+}
+.subscription-sections .box-input input::placeholder {
+  color: #fff;
+}
+.subscription-sections .box-button {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.subscription-sections .box-button .btn-submit {
+  width: 500px;
+  height: 60px;
+  background-color: #3E78BC;
+  border: none;
+  color: #fff;
+  font-size: 20px;
+  font-family: "Gilroy-Light";
+}
+.subscription-sections .box-button .btn-submit:active {
+  transform: translateY(4px);
+  transition: 0.1s;
+}
+.subscription-sections .box-button .description {
+  color: #fff;
+  font-size: 12px;
+  font-family: "Gilroy-Light";
+  text-align: center;
+}
+
+footer hr {
+  width: 100%;
+  height: 5px;
+  background-color: #f41b3b;
+  border: none;
+  margin: 100px 0 50px 0;
+}
+footer .footer-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+footer .footer-wrapper a {
+  width: 60px;
+  height: 60px;
+  align-self: end;
+}
+footer .footer-wrapper a button {
+  width: 60px;
+  height: 60px;
+  border-radius: 4px 0 0 4px;
+  border: none;
+  background-color: #f41b3b;
+}
+footer .footer-wrapper a button img {
+  width: 30px;
+  height: 30px;
+}
+footer .footer-wrapper a button:active {
+  transform: translateY(4px);
+  transition: 0.1s;
+}
+footer .footer-wrapper .footer-logo {
+  width: 210px;
+  height: 60px;
+  align-self: center;
+  margin: 60px 0 75px 0;
+}/*# sourceMappingURL=NewsBlog.css.map */
